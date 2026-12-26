@@ -1,10 +1,8 @@
-import { existsSync } from "node:fs";
-import { join } from "node:path";
 import Image from "next/image";
 import Areas from "./components/Areas";
 import Header from "./components/Header";
-import HeroFigure from "./components/HeroFigure";
 import Reveal from "./components/Reveal";
+import photo from "../public/photo.jpg";
 import {
   about,
   activities,
@@ -17,11 +15,6 @@ import {
   skills,
   visits,
 } from "./content";
-
-// Save her photo as public/photo.jpg (or .jpeg, .png, .webp) and it appears here.
-const photo = ["photo.jpg", "photo.jpeg", "photo.png", "photo.webp"].find((file) =>
-  existsSync(join(process.cwd(), "public", file)),
-);
 
 // The dial around the photo is a goniometer, the tool used to measure joint movement.
 const ticks = Array.from({ length: 37 }, (_, i) => i * 5);
@@ -77,17 +70,13 @@ export default function Home() {
           <div className="portrait">
             <Dial />
             <div className="portrait-frame">
-              {photo ? (
-                <Image
-                  src={`/${photo}`}
-                  alt={`Portrait of ${site.name}`}
-                  fill
-                  preload
-                  sizes="(max-width: 900px) 80vw, 420px"
-                />
-              ) : (
-                <HeroFigure />
-              )}
+              <Image
+                src={photo}
+                alt={`Portrait of ${site.name}`}
+                fill
+                preload
+                sizes="(max-width: 900px) 80vw, 420px"
+              />
             </div>
           </div>
         </div>

@@ -124,8 +124,6 @@ h1 span { display: block; }
 .joint-on .joint-dot { fill: var(--gold); opacity: 1; r: 10px; }
 .joint-on .joint-ring { opacity: 0.38; animation: pulse 2.4s ease-in-out infinite; }
 @keyframes pulse { 50% { transform: scale(1.45); opacity: 0.16; } }
-.hero-figure { position: absolute; inset: 14% 4% 5%; width: 92%; height: 81%; }
-.hero-figure .joint { display: none; }
 
 /* About */
 #about { padding-top: clamp(3rem, 6vw, 5rem); }

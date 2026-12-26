@@ -25,7 +25,7 @@ Then open http://localhost:3000.
 ## Change the content
 
 - **Wording and links:** everything is in `app/content.ts`, including the email and LinkedIn links.
-- **Photo:** replace `public/photo.jpg` with another upright photo, then restart the site. If there is no photo, a moving figure fills the space.
+- **Photo:** replace `public/photo.jpg` with another upright photo of the same name.
 - **Colours and layout:** `app/globals.css`. The colours are at the top.
 
 ## Where things are

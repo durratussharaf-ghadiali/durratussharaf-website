@@ -93,20 +93,16 @@ function ArmShape({ arm, far, active }: { arm: Arm; far?: boolean; active?: Area
 
 export default function Figure({
   area,
-  highlight = true,
-  className,
 }: {
   area: AreaId;
-  highlight?: boolean;
-  className?: string;
 }) {
   const p = poses[area];
-  const active = highlight ? area : undefined;
+  const active = area;
   const floor = 520;
   const hipY = floor - Math.max(reach(p.near), reach(p.far));
 
   return (
-    <svg className={`figure ${className ?? ""}`} viewBox="0 0 400 560" aria-hidden="true">
+    <svg className="figure" viewBox="0 0 400 560" aria-hidden="true">
       <line className="figure-floor" x1="40" x2="360" y1="536" y2="536" />
       <g className="limb" style={move(190, hipY)}>
         <LegShape leg={p.far} far />
