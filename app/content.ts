@@ -11,12 +11,9 @@ export const site = {
     "Durratussharaf Ghadiali is a registered physiotherapist in Mumbai working in musculoskeletal, sports and women's health physiotherapy.",
 };
 
-// Paste the full web addresses between the quotes when you have them,
-// for example "https://www.instagram.com/her-username".
 export const contact = {
   email: "dsghadiali@gmail.com",
-  instagram: "",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/durratussharaf-ghadiali-a895572a7",
 };
 
 export const about = {

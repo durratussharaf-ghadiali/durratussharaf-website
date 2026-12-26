@@ -24,8 +24,8 @@ Then open http://localhost:3000.
 
 ## Change the content
 
-- **Wording and links:** everything is in `app/content.ts`, including the email, Instagram and LinkedIn links.
-- **Photo:** save an upright photo as `public/photo.jpg` (`.jpeg`, `.png` and `.webp` also work), then restart the site. Until then, a moving figure fills the space.
+- **Wording and links:** everything is in `app/content.ts`, including the email and LinkedIn links.
+- **Photo:** replace `public/photo.jpg` with another upright photo, then restart the site. If there is no photo, a moving figure fills the space.
 - **Colours and layout:** `app/globals.css`. The colours are at the top.
 
 ## Where things are
@@ -37,7 +37,7 @@ app/
   globals.css     Colours, type and layout
   layout.tsx      Fonts, page title and description
   components/     Header, moving figure, treatment areas, scroll effect
-public/           Her photo goes here
+public/           Her photo
 ```
 
 ## Licence

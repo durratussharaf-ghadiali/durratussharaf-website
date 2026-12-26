@@ -50,11 +50,6 @@ function Dial() {
   );
 }
 
-const socials = [
-  { label: "Instagram", url: contact.instagram },
-  { label: "LinkedIn", url: contact.linkedin },
-];
-
 export default function Home() {
   return (
     <>
@@ -243,21 +238,14 @@ export default function Home() {
             <a className="contact-email" href={`mailto:${contact.email}`}>
               {contact.email}
             </a>
-            <ul className="contact-social">
-              {socials.map((s) => (
-                <li key={s.label}>
-                  {s.url ? (
-                    <a href={s.url} target="_blank" rel="noopener noreferrer">
-                      {s.label}
-                    </a>
-                  ) : (
-                    <span>
-                      {s.label} <small>link coming soon</small>
-                    </span>
-                  )}
-                </li>
-              ))}
-            </ul>
+            <a
+              className="contact-linkedin"
+              href={contact.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
             <p className="contact-foot">
               {site.name}, {site.role}
             </p>
