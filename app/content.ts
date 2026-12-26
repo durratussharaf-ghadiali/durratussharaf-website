@@ -52,8 +52,8 @@ export const areas: {
   },
   {
     id: "thigh",
-    name: "Hamstring",
-    treats: ["Hamstring strains", "Sports injuries"],
+    name: "Sports injuries",
+    treats: ["Hamstring strains"],
     approach:
       "Progressive return-to-sport programmes for athletes and recreational players.",
   },
